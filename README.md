@@ -61,3 +61,9 @@ npx @tailwindcss/cli -i ./src/tailwind.css -o ./assets/application.css --watch
 
 npx @tailwindcss/cli -i ./src/tailwind.css -o ./assets/application.css
 ```
+
+
+## SEO (Search Engine Optimization)
+
+- Effective SEO in shopify themes
+- schema.org
