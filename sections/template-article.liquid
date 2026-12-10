@@ -181,9 +181,9 @@
     {% if article.image != blank %}
       "image": [{{ article.featured_image | image_url: "medium" |  prepend: 'https' | json }} ],
     {% endif %}
-    "datePublished": "{{ article.published_at | date: '%Y-%m-%dT%H:%M:%SZ' }}",
-    "dateCreated": "{{ article.created_at | date: '%Y-%m-%dT%H:%M:%SZ' }}",
-    "dateModified": "{{ article.updated_at | date: '%Y-%m-%dT%H:%M:%SZ' }}"
+    "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }},
+    "dateCreated": "{{ article.created_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }}",
+    "dateModified": "{{ article.updated_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }}",
     "author": {
       "@type": "Person",
       "name": "{{ article.author }}"
