@@ -10,7 +10,7 @@
         </div>
       {% when 'article_author' %}
         <div class="flex items-center justify-center">
-          <div class="max-w-7xl text-center" itemscope itemtype="http://schema.org/Person">
+          <div class="max-w-7xl text-center">
             {% if section.settings.enable_author %}
               <small itemprop="author">{{ article.author }}</small>
             {% endif %}
@@ -20,7 +20,10 @@
         <div class="flex items-center justify-center">
           <div class="max-w-7xl text-center">
             {% if section.settings.enable_published_date %}
-              <time datetime="{{ article.published_at | date: format: 'on_date' }}" itemprop="datePublished dateCreated">
+              <time
+                datetime="{{ article.published_at | date: format: 'on_date' }}"
+                itemprop="datePublished dateCreated"
+              >
                 {{- article.published_at | date: '%Y-%m-%d' -}}
               </time>
             {% endif %}
