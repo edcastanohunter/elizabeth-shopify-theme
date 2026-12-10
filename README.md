@@ -38,3 +38,26 @@ If you don't have Shopify CLI installed to your computer, navigate to the [insta
 ## Not a student
 
 If you're not a student, you can still use this repository to start a new Shopify theme project. However, any issues that you will encounter throughout your development will not be supported as the instructor will only answer questions through the course's QnA page.
+
+
+# Shopify CLI
+
+```bash
+
+# login into dev space
+shopify theme dev --store ed-development-online-store
+
+```
+
+## Installing Tailwind CSS
+
+```bash
+npm install tailwindcss @tailwindcss/cli
+
+# 2. @import "tailwindcss"; in the css filw
+
+
+npx @tailwindcss/cli -i ./src/tailwind.css -o ./assets/application.css --watch
+
+npx @tailwindcss/cli -i ./src/tailwind.css -o ./assets/application.css
+```
