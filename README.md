@@ -44,7 +44,7 @@ If you're not a student, you can still use this repository to start a new Shopif
 ```bash
 
 # login into dev space
-shopify theme dev --store ed-development-online-store
+shopify theme dev --store ed-development-online-store --port 9293
 
 ```
 
