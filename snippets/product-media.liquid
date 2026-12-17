@@ -1,0 +1,25 @@
+{% case media.media_type %}
+  {% when 'image' %}
+    <img
+      src="{{ media.preview_image | image_url: width: 480 }}"
+      alt="{{ media.preview_image.alt | escape }}"
+      width="{{ media.preview_image.width }}"
+      height="{{ media.preview_image.height }}"
+      class="w-full h-full object-cover"
+    >
+
+  {% when 'external_video' %}
+    {{ media | external_video_tag: class: 'w-full h-80 object-cover' }}
+
+  {% when 'video' %}
+    {{ media | video_tag: controls: true, class: 'w-full h-full object-cover' }}
+
+  {% when 'model' %}
+    {{ media | model_viewer_tag }}
+
+  {% else %}
+    {{ media | media_tag }}
+
+  {% else %}
+
+{% endcase %}
